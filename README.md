@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hello world, I'm CarolCook28566 🌿
 
-<!--
-**CarolCook28566/CarolCook28566** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Freelance developer · Building a game engine
 
-Here are some ideas to get you started:
+> Morning, I'm a backend engineer. Getting better at Rust. Working mostly in Zig. Speaks Vietnamese, Thai & a bit of Indonesian. Loves camping.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Toolbox:** `Python & Django` · `Ruby` · `Python, Go & Rust` · `Lua` · `Python & PyTorch`
+
+### Away from the keyboard
+
+- Enjoys tennis and home labs
+- Will happily debate editor themes
+
+### What I'm up to
+
+- 🔨 Building a bot for personal use
+- 🧪 Exploring type systems
+
+### Who am I
+
+- 🔭 Currently building a home lab setup
+- ⚡ Enjoys skiing
+- 🌱 Learning Hindi and Romanian
+
+---
+
+_Talk is cheap. Show me the code. — Linus Torvalds_
